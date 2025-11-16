@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.translate1{
+    transform: translateX(-50%);
+}
+
+  .no-scrollbar::-webkit-scrollbar {
+          display: none;
+      }
